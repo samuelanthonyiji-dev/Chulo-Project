@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">C</span>
+      <div>
+        <p class="eyebrow">Student Portfolio</p>
+        <h1>Chulo Academia</h1>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="planner.html">Planner</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro-panel">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Send a message with strong validation rules.</h2>
+        <p>Complete all required fields. JavaScript ensures email and phone formats are valid before submission.</p>
+      </div>
+    </section>
+
+    <section class="panel contact-panel">
+      <form id="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+          <span class="error-message" id="name-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" required />
+          <span class="error-message" id="email-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" required pattern="[0-9]+" />
+          <span class="error-message" id="phone-error"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <span class="error-message" id="message-error"></span>
+        </div>
+        <button type="submit" class="button">Send Message</button>
+        <p class="success-message" id="form-success"></p>
+      </form>
+
+      <aside class="media-block">
+        <h3>Multimedia Showcase</h3>
+        <p>Audio sample included as part of the academic portfolio demonstration.</p>
+        <audio controls src="assets/audio/theme.wav">Your browser does not support audio playback.</audio>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Academic Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

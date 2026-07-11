@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academic Planner</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">C</span>
+      <div>
+        <p class="eyebrow">Student Portfolio</p>
+        <h1>Chulo Academia</h1>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="planner.html" class="active">Planner</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro-panel">
+      <div>
+        <p class="eyebrow">Academic Planner</p>
+        <h2>Interactive task management for academic priorities.</h2>
+        <p>Add new tasks, mark them complete, and remove items once finished. JavaScript updates the page dynamically for immediate feedback.</p>
+      </div>
+    </section>
+
+    <section class="panel planner-panel">
+      <form id="task-form" class="task-form">
+        <label for="task-input">Add a new task</label>
+        <div class="task-controls">
+          <input id="task-input" type="text" placeholder="Add assignment, study session, or review item" />
+          <button type="submit" class="button">Add Task</button>
+        </div>
+      </form>
+
+      <div class="task-summary">
+        <div>
+          <h3>Task count</h3>
+          <p id="task-count">0 tasks</p>
+        </div>
+        <div>
+          <h3>Completed</h3>
+          <p id="completed-count">0 done</p>
+        </div>
+      </div>
+
+      <ul id="task-list" class="task-list"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Academic Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
